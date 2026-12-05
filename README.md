@@ -1,5 +1,11 @@
 # CHAIN LETTER — a word game where one chain keeps changing its mind
 
+[![make.fun · u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+[![rank](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/JEFF4RICHA/makefun-word-game/rank.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+[![reward](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/JEFF4RICHA/makefun-word-game/reward.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+
+Built for the [make.fun bounty "Build a Word Game People Want to Play"](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01) ($100, 10 places paid).
+
 **The twist:** one word chain, shifting categories. Each word must start with
 the last letter of the word before it **and** belong to the category card on
 the table (animals, food, places, sports, nature, things). The category
@@ -47,6 +53,3 @@ stages a screenshot scene instead of running the loop.
   EAGLE → ELEVATOR (one pass on a dead-end letter).
 - End scene: 13 valid words, score 132, longest chain 11, best word
   EARTHQUAKE, accuracy 81% (13/16), grade C — then 3 wrong words end it.
-
-Built for the make.fun bounty "Build a Word Game People Want to Play"
-($100, 10 places paid), with the make.fun kit.
